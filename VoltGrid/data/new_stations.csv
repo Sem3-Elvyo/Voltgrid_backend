@@ -1,0 +1,10 @@
+name,city,type,ports,power_kw,price_per_kwh,distance_km
+Fatehgarh Sahib Plaza,Sirhind,DC,2,60,19.5,24.0
+"Phase 7, Mohali Hub",Mohali,DC,3,90,22.0,15.0
+Bathinda Fort Charge,Bathinda,AC,2,22,11.0,92.0
+Samana Road Point,Patiala,AC,1,7.4,8.5,9.5
+X,Patiala,AC,1,7.4,8.5,9.5
+Moga Chowk Express,Moga,DC,2,50,abc,110.0
+Jalandhar Bypass Hub,Jalandhar,XX,2,60,20.0,120.0
+City Centre Fast Hub,Chandigarh,DC,1,50,18.0,2.5
+Rupnagar Riverside,Ropar,DC,2,60,18.0

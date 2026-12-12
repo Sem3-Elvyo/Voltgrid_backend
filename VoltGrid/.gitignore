@@ -1,0 +1,11 @@
+out/
+exports/
+receipts/
+backups/
+*.class
+.idea/
+.vscode/
+out-test/
+sources.txt
+sources-test.txt
+node_modules/
