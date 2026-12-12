@@ -1,0 +1,2 @@
+SKIPPED: MySQL is not reachable (SQLException: No suitable driver found for jdbc:mysql://localhost:3306/?useSSL=false&allowPublicKeyRetrieval=true)
+0 database tests were run. Start MySQL, put the connector jar in lib/ and run again.
