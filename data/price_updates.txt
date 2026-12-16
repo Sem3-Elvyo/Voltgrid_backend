@@ -1,0 +1,7 @@
+# station id, new price per kWh   (read with StreamTokenizer; lines starting with # are comments)
+1   19.5
+3   12.5
+4   8.5      # campus charger
+15  7.0
+99  10.0
+8   300

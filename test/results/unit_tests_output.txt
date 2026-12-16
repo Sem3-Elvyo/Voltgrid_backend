@@ -1,0 +1,59 @@
+== payment rules
+PASS  UPI ravi@upi is valid
+PASS  UPI without @ is invalid
+PASS  UPI with empty bank is invalid
+PASS  UPI null is invalid
+PASS  Luhn: 4242424242424242 passes
+PASS  Luhn: 4000000000000002 passes (demo decline card is a real-looking number)
+PASS  Luhn: 1234123412341234 fails
+PASS  expiry next year is valid
+PASS  expiry last year is invalid
+PASS  expiry month 13 is invalid
+PASS  expiry without slash is invalid
+PASS  top-up with WALLET is refused
+PASS  bad UPI is refused
+PASS  bad card number is refused
+PASS  short card number is refused
+PASS  expired card is refused
+PASS  2-digit CVV is refused
+PASS  unknown method is refused
+PASS  top-up below minimum is refused
+PASS  top-up above maximum is refused
+PASS  top-up NaN is refused
+== card privacy
+PASS  stored text is only the last 4 digits
+PASS  stored text has no CVV
+PASS  UPI id is stored lower case
+PASS  wallet payment is stored as 'wallet'
+== promo codes and tiers
+PASS  Bronze below 2000
+PASS  Silver at 2000
+PASS  Gold at 5000
+PASS  Bronze 0%
+PASS  Silver 2%
+PASS  Gold 5%
+PASS  the three promo codes exist
+== pricing
+PASS  flat tariff never changes the price
+PASS  peak tariff 19:00 is x1.25
+PASS  peak tariff 23:00 is x0.80
+PASS  peak tariff 12:00 is the base price
+PASS  energy from 20% to 80% of a 40 kWh battery = 24 kWh
+PASS  going down gives 0 kWh
+PASS  plan 1 is flat, plan 2 is peak
+== helpers
+PASS  page 2 of size 3
+PASS  page past the end is empty
+PASS  CSV text() blocks formula injection
+PASS  CSV line quotes a comma
+PASS  email check accepts a normal email
+PASS  email check rejects text without @
+== CSV receipt file
+PASS  first line is the header
+PASS  file name uses the receipt number
+PASS  receipt shows the amount 500.00
+PASS  receipt shows only the masked card
+PASS  customer name starting with = is neutralised
+PASS  receipt has 15 lines
+
+51 passed, 0 failed
